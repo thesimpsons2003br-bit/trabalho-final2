@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site — JavaScript</title>
+    <style>
+        body { margin:0; font-family: Arial, sans-serif; background:#f4f4f4; }
+        header { background:#222; color:white; padding:20px; text-align:center; }
+        nav { background:#333; display:flex; flex-wrap:wrap; }
+        nav a {
+            padding:15px 20px;
+            text-decoration:none;
+            color:white;
+            font-weight:bold;
+        }
+        nav a:hover { background:#555; }
+        section {
+            display:none;
+            padding:30px;
+            max-width:900px;
+            margin:20px auto;
+            background:white;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+        section.active { display:block; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>JavaScript — Guia Completo</h1>
+</header>
+
+<nav>
+    <a href="#" onclick="show('oq')">O que é JavaScript?</a>
+    <a href="#" onclick="show('intro')">Introdução</a>
+    <a href="#" onclick="show('hist')">História</a>
+    <a href="#" onclick="show('imp')">Importância</a>
+    <a href="#" onclick="show('vant')">Vantagens</a>
+    <a href="#" onclick="show('desv')">Desvantagens</a>
+    <a href="#" onclick="show('cur')">Curiosidades</a>
+    <a href="#" onclick="show('ex')">Exemplos</a>
+    <a href="#" onclick="show('conc')">Conclusão</a>
+    
+</nav>
+
+<section id="oq" class="active">
+    <h2>O que é JavaScript?</h2>
+   
+     <p>JavaScript é uma linguagem de programação usada principalmente para criar interatividade em páginas web.</p>
+     <img src="download (2).png" alt="">
+    </section>
+    
+<section id="intro">
+    <h2>Introdução</h2>
+    <p>JavaScript é uma linguagem de programação interpretada, baseada em scripts, amplamente utilizada para desenvolvimento
+         web. Ela permite criar páginas dinâmicas e interativas, sendo executada principalmente no navegador do usuário.</p>
+    <img src="download.png " alt="">
+        </section>
+
+<section id="hist">
+    <h2>História</h2>
+    <p>Criada em 1995 por Brendan Eich na Netscape.
+Inicialmente chamada de Mocha, depois LiveScript, e finalmente JavaScript.
+Tornou-se padrão com a especificação ECMAScript (ECMA-262) em 1997.
+Evoluiu para ser usada também no back-end (Node.js) e em aplicações móveis.</p>
+  <img src="download.png " alt="">
+</section>
+
+<section id="imp">
+    <h2>Importância</h2>
+    <p>É a linguagem padrão da web, suportada por todos os navegadores.
+Permite interatividade, animações, validação de formulários e integração com APIs.
+Essencial para frameworks modernos como React, Angular e Vue.</p>
+  <img src="download.png " alt="">
+</section>
+
+<section id="vant">
+    <h2>Vantagens</h2>
+    <p>Universal: roda em qualquer navegador.
+Versátil: front-end, back-end, mobile, desktop.
+Grande comunidade: muitos recursos, bibliotecas e frameworks.
+Alta demanda no mercado de trabalho.</p>
+  <img src="download.png " alt="">
+</section>
+
+<section id="desv">
+    <h2>Desvantagens</h2>
+    <p>Dependência do navegador: pode variar entre versões.
+Segurança: vulnerável a ataques como XSS se mal implementado.
+Performance: não é tão rápido quanto linguagens compiladas.</p>
+  <img src="download.png " alt="">
+</section>
+
+<section id="cur">
+    <h2>Curiosidades</h2>
+    <p>Apesar do nome, não tem relação direta com Java.
+É uma das linguagens mais populares do mundo.
+Pode ser usada até para criar jogos e inteligência artificial.</p>
+  <img src="download.png " alt="">
+</section>
+
+<section id="ex">
+    <h2>Exemplos</h2>
+    <p>Exemplo simples:
+JavaScriptconsole.log("Olá, mundo!");Mostrar mais linhas
+Interatividade:
+JavaScriptdocument.getElementById("btn").addEventListener("click", function() 
+{    alert("Botão clicado!");});Mostrar mais linha.</p>
+  <img src="download.png " alt="">
+</section>
+
+<section id="conc">
+    <h2>Conclusão</h2>
+    <p>JavaScript é uma linguagem essencial para qualquer desenvolvedor web.
+         Sua evolução e versatilidade a tornam indispensável no desenvolvimento moderno, tanto no front-end quanto no back-end.</p>
+  <img src="download.png " alt="">
+        </section>
+
+<script>
+function show(id) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+}
+
+</script>
+
+
+</body>
+</html>
